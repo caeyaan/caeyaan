@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hello!
+I'm Cae and I make games, music and other stuff.
+I'm currently in the process of learning programming, by making fun lil projects :D
 
-<!--
-**caeyaan/caeyaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I also am terrible at naming anything I make.
 
-Here are some ideas to get you started:
+* Pronouns: he/him
+* Fav language: C/C3
+* Ide: lazyvim (i know)
+* OS: CachyOS
+* Fav ISA: x86_64
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you want to reach out to me... I'm only really active in [Scratch](https://scratch.mit.edu/users/GBsuperStudios/) and [Pixilart](https://www.pixilart.com/caeyaan).
+
