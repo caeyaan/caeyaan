@@ -1,5 +1,5 @@
 ## Hello!
-![self](Caeyaan.png)
+![canonical pfp](Caeyaan.png)
 
 I'm Cae and I make games, music and other stuff.
 I'm currently in the process of learning programming, by making fun lil' projects :D
